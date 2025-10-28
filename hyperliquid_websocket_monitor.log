@@ -1,0 +1,19 @@
+2025-10-28 21:01:55,995 - root - INFO - Starting WebSocket monitoring for 6 addresses
+2025-10-28 21:01:56,280 - root - ERROR - Failed to send Slack message: 404 Client Error: Not Found for url: https://hooks.slack.com/services/TEST/TEST/TEST
+2025-10-28 21:01:56,461 - websocket - INFO - Websocket connected
+2025-10-28 21:01:56,461 - root - INFO - WebSocket connected
+2025-10-28 21:01:56,461 - root - INFO - Subscribed to user events for 0x67293D914eAFb26878534571add81F6Bd2D9fE06
+2025-10-28 21:01:56,461 - root - INFO - Subscribed to user fills for 0x67293D914eAFb26878534571add81F6Bd2D9fE06
+2025-10-28 21:01:56,461 - root - INFO - Subscribed to user events for 0x1b7A7D099a670256207a30dD0AE13D35f278010f
+2025-10-28 21:01:56,461 - root - INFO - Subscribed to user fills for 0x1b7A7D099a670256207a30dD0AE13D35f278010f
+2025-10-28 21:01:56,461 - root - INFO - Subscribed to user events for 0x59fA085d106541A834017b97060bcBBb0aa82869
+2025-10-28 21:01:56,461 - root - INFO - Subscribed to user fills for 0x59fA085d106541A834017b97060bcBBb0aa82869
+2025-10-28 21:01:56,461 - root - INFO - Subscribed to user events for 0x56D652e62998251b56C8398FB11fcFe464c08F84
+2025-10-28 21:01:56,462 - root - INFO - Subscribed to user fills for 0x56D652e62998251b56C8398FB11fcFe464c08F84
+2025-10-28 21:01:56,462 - root - INFO - Subscribed to user events for 0xC20aC4Dc4188660cBF555448AF52694CA62b0734
+2025-10-28 21:01:56,462 - root - INFO - Subscribed to user fills for 0xC20aC4Dc4188660cBF555448AF52694CA62b0734
+2025-10-28 21:01:56,462 - root - INFO - Subscribed to user events for 0x7A8Fd8bBA33e37361ca6b0cb4518A44681BaD2f3
+2025-10-28 21:01:56,462 - root - INFO - Subscribed to user fills for 0x7A8Fd8bBA33e37361ca6b0cb4518A44681BaD2f3
+2025-10-28 21:02:06,214 - root - INFO - Monitoring stopped by user
+2025-10-28 21:02:06,295 - root - WARNING - WebSocket closed: None - None
+2025-10-28 21:02:06,531 - root - ERROR - Failed to send Slack message: 404 Client Error: Not Found for url: https://hooks.slack.com/services/TEST/TEST/TEST
